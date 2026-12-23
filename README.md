@@ -179,6 +179,12 @@ LCD에는 한 번에 두 메뉴가 표시됩니다.
 | Best record/Miss Count | Top 100 영구 순위표로 확장했으며 Miss Count는 저장하지 않음 |
 | 상황별 사운드 | Title, InGame, Result, Credit BGM과 버튼/시작/성공/실패 효과음 구현 |
 
+## 시스템 구성과 데이터 흐름
+
+![STM32F411RE의 ADC·GPIO 입력, 게임 상태 머신, LCD·LED·FND·부저 출력 및 Flash 기록 구성도](docs/images/system-architecture.png)
+
+팀 전체 시스템 구성도입니다. 녹색으로 표시한 조이스틱과 LCD1602는 본인이 담당한 주요 입출력 모듈이며, 스테이지 로직 수정과 통합 작업은 위의 '팀에서 맡은 일'을 참고하세요.
+
 ## 상태 머신
 
 게임 화면과 로직은 다음 6개 상태로 분리되어 있습니다.
